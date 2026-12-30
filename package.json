@@ -1,0 +1,17 @@
+{
+  "name": "winter-parity-press",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Teach a list transformation with examples. Generate the same function in six programming languages without translating a prompt.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/parity-press/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/parity-press/model.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py parity-press"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
